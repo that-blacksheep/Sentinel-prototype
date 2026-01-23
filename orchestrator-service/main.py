@@ -24,8 +24,8 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-SHIELD_URL = "http://localhost:8000/shield"
-SCRUBBER_URL = "http://localhost:8001/redact"
+SHIELD_URL = "https://ayandev101-sentinel-shield.hf.space/docs"
+SCRUBBER_URL = "https://ayandev101-sentinel-scrubber.hf.space/docs"
 
 @app.post("/chat")
 async def chat(payload: dict):
